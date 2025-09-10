@@ -1,0 +1,14 @@
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\bin\Debug\net8.0\Módulo01.exe
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\bin\Debug\net8.0\Módulo01.deps.json
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\bin\Debug\net8.0\Módulo01.runtimeconfig.json
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\bin\Debug\net8.0\Módulo01.dll
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\bin\Debug\net8.0\Módulo01.pdb
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\obj\Debug\net8.0\Módulo01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\obj\Debug\net8.0\Módulo01.AssemblyInfoInputs.cache
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\obj\Debug\net8.0\Módulo01.AssemblyInfo.cs
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\obj\Debug\net8.0\Módulo01.csproj.CoreCompileInputs.cache
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\obj\Debug\net8.0\Módulo01.dll
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\obj\Debug\net8.0\refint\Módulo01.dll
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\obj\Debug\net8.0\Módulo01.pdb
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\obj\Debug\net8.0\Módulo01.genruntimeconfig.cache
+C:\Temp\Flowtec Academy\Módulo01\Módulo01\obj\Debug\net8.0\ref\Módulo01.dll
